@@ -1,0 +1,422 @@
+<!doctype html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>谷谷 | 视觉设计师作品集预览</title>
+    <link rel="stylesheet" href="./src/styles.css" />
+    <link rel="stylesheet" href="./src/StarBorder.css" />
+    <link rel="stylesheet" href="./src/TiltedCard.css" />
+    <style>
+      .heroFallback {
+        background:
+          radial-gradient(ellipse at 70% 27%, rgba(77, 229, 224, 0.34), transparent 30%),
+          radial-gradient(ellipse at 56% 73%, rgba(15, 214, 92, 0.24), transparent 23%),
+          linear-gradient(112deg, rgba(0, 10, 14, 0.78), rgba(0, 24, 30, 0.62) 60%, rgba(0, 8, 12, 0.94)),
+          url("./public/assets/project-1.png") center / cover;
+        transform: scale(1.08);
+      }
+    </style>
+  </head>
+  <body>
+    <main>
+      <section class="hero" id="top">
+        <video class="heroVideo" autoplay muted loop playsinline poster="./public/assets/project-1.png">
+          <source src="./public/assets/hero-showreel.mp4" type="video/mp4" />
+        </video>
+        <div class="heroFallback" aria-hidden="true"><span></span><span></span><span></span></div>
+        <div class="motionBlurField" aria-hidden="true"><span></span><span></span><span></span><span></span><span></span><span></span></div>
+        <div class="grain" aria-hidden="true"></div>
+        <header class="nav">
+          <a class="brand" href="#top">GUGU</a>
+          <nav class="navLinks">
+            <a href="#experience">经历</a><a href="#projects">项目</a><a href="#strengths">优势</a><a href="#contact">联系</a>
+          </nav>
+          <a class="contactButton starContact star-border-container" href="#contact"><span class="border-gradient-bottom" aria-hidden="true"></span><span class="border-gradient-top" aria-hidden="true"></span><span class="inner-content">联系我 ↗</span></a>
+        </header>
+        <div class="container heroContent">
+          <div class="heroPosterGrid" aria-hidden="true"></div>
+          <div class="heroCover reveal-up">
+            <div class="heroCoordinate"><span>坐标</span><span>杭州</span></div>
+            <p class="heroCoverLabel">视觉设计与品牌之美</p>
+            <div class="heroCoverTitle"><span>DESIGN</span><span>PORTFOLIO</span></div>
+            <p class="heroCoverCn">个人作品集</p>
+            <div class="heroCoverRole"><strong>◎ 视觉设计师</strong><span>Visual / 3D / AI Designer</span></div>
+            <div class="heroCoverIndex"><span>1/7</span><strong>GUGU</strong></div>
+            <a class="heroCoverScroll" href="#projects">↓ Scroll to explore</a>
+          </div>
+          <div class="heroBottom reveal-up reveal-delay-1">
+            <div class="heroDisciplines">
+              <span>BRAND VISUAL</span><span>3D MOTION</span><span>AI DESIGN</span><span>DIGITAL CAMPAIGN</span>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section class="projectRailSection" id="projects" aria-label="项目快速浏览">
+        <div class="circularGalleryWrap staticCircularGallery reveal-up" data-project-rail>
+          <article class="edgeGalleryCard">
+            <img src="./public/assets/render-gallery/render-01.jpg" alt="冷感折射" />
+            <h3>冷感折射</h3>
+          </article>
+          <article class="edgeGalleryCard">
+            <img src="./public/assets/render-gallery/render-02.jpg" alt="流光器物" />
+            <h3>流光器物</h3>
+          </article>
+          <article class="edgeGalleryCard">
+            <img src="./public/assets/render-gallery/render-03.png" alt="透明构成" />
+            <h3>透明构成</h3>
+          </article>
+          <article class="edgeGalleryCard">
+            <img src="./public/assets/render-gallery/render-04.gif" alt="动态光影" />
+            <h3>动态光影</h3>
+          </article>
+          <article class="edgeGalleryCard">
+            <img src="./public/assets/render-gallery/render-05.png" alt="蓝调装置" />
+            <h3>蓝调装置</h3>
+          </article>
+          <article class="edgeGalleryCard">
+            <img src="./public/assets/render-gallery/render-06.webp" alt="时光瓶身" />
+            <h3>时光瓶身</h3>
+          </article>
+          <article class="edgeGalleryCard">
+            <img src="./public/assets/render-gallery/render-07.jpg" alt="产品静物" />
+            <h3>产品静物</h3>
+          </article>
+          <article class="edgeGalleryCard">
+            <img src="./public/assets/render-gallery/render-08.jpg" alt="材质实验" />
+            <h3>材质实验</h3>
+          </article>
+          <article class="edgeGalleryCard">
+            <img src="./public/assets/render-gallery/render-09.jpg" alt="极简折射" />
+            <h3>极简折射</h3>
+          </article>
+          <article class="edgeGalleryCard">
+            <img src="./public/assets/render-gallery/render-10.jpg" alt="活动视觉" />
+            <h3>活动视觉</h3>
+          </article>
+          <article class="edgeGalleryCard">
+            <img src="./public/assets/render-gallery/render-11.jpg" alt="玻璃渲染" />
+            <h3>玻璃渲染</h3>
+          </article>
+          <article class="edgeGalleryCard">
+            <img src="./public/assets/render-gallery/render-12.jpg" alt="版式样张" />
+            <h3>版式样张</h3>
+          </article>
+          <article class="edgeGalleryCard">
+            <img src="./public/assets/render-gallery/render-13.jpg" alt="美妆灵感" />
+            <h3>美妆灵感</h3>
+          </article>
+        </div>
+      </section>
+
+      <section class="section experience" id="experience">
+        <div class="container profileCompact">
+          <header class="profileCompactTop reveal-up">
+            <div><span>VISUAL DESIGN</span><span>3D MOTION</span><span>AI DESIGN</span></div>
+            <p><strong>9 YEARS</strong><span>DESIGN EXPERIENCE</span></p>
+          </header>
+          <div class="profileCompactGrid">
+            <article class="profileAboutCard reveal-up">
+              <span class="profileCompactLabel">关于我 / ABOUT</span>
+              <div class="profileAboutBody"><img src="./public/assets/portrait-blue.png" alt="谷谷的蓝色光影肖像" /><div><h2>在视觉、三维与 AI 之间建立品牌表达</h2><p>我关注品牌在线上场景中的识别度与延展性，从视觉系统、产品叙事到动态内容，建立清晰且可持续复用的设计语言。</p><div class="profileMiniStats"><span><strong>9+</strong>年经验</span><span><strong>7</strong>代表品牌</span><span><strong>3D</strong>动态创意</span></div></div></div>
+            </article>
+            <article class="profileExperienceCard reveal-up reveal-delay-1">
+              <span class="profileCompactLabel">项目经验 / EXPERIENCE</span>
+              <div class="profileExperienceList">
+                <div><span>01</span><div><strong>九阳 / 三只松鼠</strong><p>品牌线上视觉规范、产品页面、主图及传播素材的系统化设计与升级。</p></div></div>
+                <div><span>02</span><div><strong>华为东北区域 / 永艺电竞椅</strong><p>裸眼 3D、科技动态创意与年轻化内容，适配短视频及线上宣发场景。</p></div></div>
+                <div><span>03</span><div><strong>巴拉巴拉 / 全棉时代 / 慕苏美容仪</strong><p>围绕服饰、生活方式与美妆用户，完成视觉焕新、标准化与内容转化设计。</p></div></div>
+              </div>
+            </article>
+          </div>
+          <div class="profileRoadmap reveal-up reveal-delay-1">
+            <div class="profileRoadmapHeader"><span>能力路径 / CAPABILITY ROADMAP</span><strong>04 CORE SKILLS</strong></div>
+            <div class="profileCapabilityGrid">
+              <article><b>▦</b><div><span>01 / SYSTEM</span><h3>品牌视觉系统</h3><p>统一线上页面、主图与传播素材的视觉语言。</p></div></article>
+              <article><b>◇</b><div><span>02 / 3D</span><h3>三维空间表达</h3><p>以材质、光影和构图塑造产品质感。</p></div></article>
+              <article><b>✦</b><div><span>03 / AI</span><h3>AI 设计工作流</h3><p>用于概念探索、风格延展和内容提效。</p></div></article>
+              <article><b>▶</b><div><span>04 / MOTION</span><h3>动态传播内容</h3><p>适配短视频、电商与品牌线上传播场景。</p></div></article>
+            </div>
+          </div>
+          <footer class="profileCompactFooter reveal-up reveal-delay-2"><p><span>合作项目</span>九阳 / 三只松鼠 / 华为东北区域 / 巴拉巴拉 / 永艺电竞椅 / 全棉时代 / 慕苏美容仪</p><div><a href="#">☎ 186xxxx9566</a><a href="#">✉ 105xxxxx63</a></div></footer>
+        </div>
+      </section>
+
+      <section class="section projects editorialSection" id="works">
+        <div class="container">
+          <div class="sectionHeader reveal-up"><div><p class="sectionKicker">Selected Works</p><h2 class="scroll-float static-scroll-float">商业项目</h2></div></div>
+          <div class="projectGrid">
+            <article class="projectCard reveal-up reveal-delay-1"><img src="./public/assets/commercial-september-kv.png" alt="九月 KV 海报" /><div class="projectMeta"><span>01</span><p>品牌主视觉 / KV 设计</p></div><div class="projectCopy"><h3>九月 KV 海报</h3><p>围绕品牌阶段传播主题完成主视觉设计，通过明确的视觉重心与色彩节奏强化活动识别度。</p></div></article>
+            <article class="projectCard reveal-up reveal-delay-2"><img src="./public/assets/commercial-huawei-3d.png" alt="华为裸眼 3D 线下店铺" /><div class="projectMeta"><span>02</span><p>裸眼 3D / 门店传播</p></div><div class="projectCopy"><h3>华为裸眼 3D 线下店铺</h3><p>为华为区域线下门店打造裸眼 3D 创意内容，兼顾空间观看效果、科技感与品牌传播效率。</p></div></article>
+            <article class="projectCard reveal-up reveal-delay-3"><img src="./public/assets/commercial-jmgo-projector.png" alt="坚果投影仪" /><div class="projectMeta"><span>03</span><p>产品视觉 / 电商传播</p></div><div class="projectCopy"><h3>坚果投影仪</h3><p>以产品核心卖点为线索组织画面信息，建立兼具质感、场景氛围与转化效率的产品视觉。</p></div></article>
+            <article class="projectCard reveal-up reveal-delay-3"><img src="./public/assets/commercial-musu-beauty.png" alt="慕苏美容仪海报" /><div class="projectMeta"><span>04</span><p>美容科技 / 海报设计</p></div><div class="projectCopy"><h3>慕苏美容仪海报</h3><p>结合美容科技属性与精致消费语境，塑造轻盈、克制且具有产品吸引力的商业海报视觉。</p></div></article>
+          </div>
+        </div>
+      </section>
+
+      <section class="section strengths editorialSection" id="strengths">
+        <div class="container">
+          <div class="sectionHeader reveal-up"><div><p class="sectionKicker">Capabilities</p><h2 class="scroll-float static-scroll-float">个人优势</h2></div></div>
+          <div class="scroll-stack-scroller strengthStack staticStrengthStack strengthEditorialStack reveal-up">
+            <div class="scroll-stack-inner">
+              <article class="scroll-stack-card strengthCard strengthStackCard-1"><div class="strengthCardCopy"><span>01</span><h3>品牌线上视觉系统</h3><p>从主视觉、详情页到新媒体素材，把分散内容收束成统一、可复用的线上视觉语言。</p></div><div class="strengthCardSignal" aria-hidden="true">▦</div></article>
+              <article class="scroll-stack-card strengthCard strengthStackCard-2"><div class="strengthCardCopy"><span>02</span><h3>三维与空间感表达</h3><p>擅长通过 3D 构图、材质、光影和透视制造产品的高级感与科技感。</p></div><div class="strengthCardSignal" aria-hidden="true">◇</div></article>
+              <article class="scroll-stack-card strengthCard strengthStackCard-3"><div class="strengthCardCopy"><span>03</span><h3>AI 设计工作流</h3><p>将 AI 生成、视觉探索和后期修整结合，用更快节奏产出方向清晰的创意方案。</p></div><div class="strengthCardSignal" aria-hidden="true">✦</div></article>
+              <article class="scroll-stack-card strengthCard strengthStackCard-4"><div class="strengthCardCopy"><span>04</span><h3>动态传播意识</h3><p>熟悉短视频、朋友圈、电商与门店宣发物料的差异，能为不同触点设计合适的视觉节奏。</p></div><div class="strengthCardSignal" aria-hidden="true">▶</div></article>
+              <div class="scroll-stack-end"></div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section class="contactFinal" id="contact">
+        <div class="container contactInner">
+          <p class="sectionKicker reveal-up">Contact</p>
+          <h2 class="scroll-float static-scroll-float">让下一次视觉升级，从一次具体沟通开始。</h2>
+          <div class="contactPanel reveal-up reveal-delay-1"><a href="#"><i>☎</i><span><small>PHONE / 电话</small><strong>186xxxx9566</strong></span></a><a href="#"><i>✉</i><span><small>EMAIL / 邮箱</small><strong>105xxxxx63</strong></span></a><div class="qrSlot"><i>✦</i><span><small>WECHAT / 微信</small><strong>二维码位置</strong></span></div></div>
+        </div>
+      </section>
+    </main>
+    <script>
+      document.querySelectorAll(".static-scroll-float").forEach((title) => {
+        const text = title.textContent;
+        title.textContent = "";
+        const textWrap = document.createElement("span");
+        textWrap.className = "scroll-float-text";
+        [...text].forEach((char, index) => {
+          const span = document.createElement("span");
+          span.className = "char";
+          span.style.setProperty("--char-index", index);
+          span.textContent = char === " " ? "\u00A0" : char;
+          textWrap.appendChild(span);
+        });
+        title.appendChild(textWrap);
+      });
+
+      const floatObserver = new IntersectionObserver((entries) => {
+        entries.forEach((entry) => {
+          entry.target.classList.toggle("is-visible", entry.isIntersecting);
+        });
+      }, { threshold: 0.16, rootMargin: "-8% 0px -8% 0px" });
+
+      document.querySelectorAll(".static-scroll-float").forEach((title) => {
+        floatObserver.observe(title);
+      });
+
+      const revealObserver = new IntersectionObserver((entries) => {
+        entries.forEach((entry) => {
+          entry.target.classList.toggle("is-visible", entry.isIntersecting);
+        });
+      }, { threshold: 0.12, rootMargin: "-8% 0px -8% 0px" });
+
+      document.querySelectorAll(".reveal-up").forEach((element) => {
+        revealObserver.observe(element);
+      });
+
+      const rail = document.querySelector("[data-project-rail]");
+      const railSection = rail?.closest(".projectRailSection");
+      if (rail && railSection) {
+      rail.innerHTML = rail.innerHTML + rail.innerHTML;
+      const edgeCards = [...rail.querySelectorAll(".edgeGalleryCard")];
+      const originalItems = edgeCards.map((card) => ({
+        src: card.querySelector("img").src,
+        alt: card.querySelector("img").alt,
+        title: card.querySelector("h3").textContent
+      }));
+      const scrollState = { current: 0, target: 0, last: 0, ease: 0.085 };
+      let dragging = false;
+      let dragX = 0;
+      let dragStart = 0;
+      let snapTimer = null;
+
+      const galleryMetrics = () => {
+        const cardWidth = edgeCards[0].offsetWidth;
+        const gap = Math.min(78, Math.max(38, rail.clientWidth * 0.055));
+        return {
+          cardWidth,
+          itemWidth: cardWidth + gap,
+          total: (cardWidth + gap) * edgeCards.length,
+          visibleSlots: Math.ceil(rail.clientWidth / (cardWidth + gap)) + 4
+        };
+      };
+
+      const checkSnap = () => {
+        const { itemWidth, total } = galleryMetrics();
+        const normalized = scrollState.target % total;
+        const itemIndex = Math.round(normalized / itemWidth);
+        scrollState.target = itemWidth * itemIndex;
+      };
+
+      const renderGallery = () => {
+        const metrics = galleryMetrics();
+        scrollState.current += (scrollState.target - scrollState.current) * scrollState.ease;
+        if (Math.abs(scrollState.current) > metrics.total * 2) {
+          scrollState.current = scrollState.current % metrics.total;
+          scrollState.target = scrollState.target % metrics.total;
+        }
+        const half = rail.clientWidth / 2;
+        const bend = 90;
+
+        const baseIndex = Math.floor(scrollState.current / metrics.itemWidth);
+        const offsetWithin = scrollState.current - baseIndex * metrics.itemWidth;
+        edgeCards.forEach((card, index) => {
+          if (index >= metrics.visibleSlots) {
+            card.style.opacity = 0;
+            return;
+          }
+          const dataIndex = ((baseIndex + index) % originalItems.length + originalItems.length) % originalItems.length;
+          const source = originalItems[dataIndex];
+          if (card.dataset.sourceIndex !== String(dataIndex)) {
+            card.dataset.sourceIndex = String(dataIndex);
+            card.querySelector("img").src = source.src;
+            card.querySelector("img").alt = source.alt;
+            card.querySelector("h3").textContent = source.title;
+          }
+          const x = (index - Math.floor(metrics.visibleSlots / 2)) * metrics.itemWidth - offsetWithin;
+
+          const distance = Math.min(Math.abs(x), half);
+          const radius = (half * half + bend * bend) / (2 * bend);
+          const arc = radius - Math.sqrt(Math.max(0, radius * radius - distance * distance));
+          const y = -arc * 0.72;
+          const rotate = -Math.sign(x) * Math.asin(distance / radius) * 22;
+          const activeDistance = Math.abs(x);
+          const focus = Math.max(0, 1 - activeDistance / (metrics.itemWidth * 1.35));
+          const opacity = Math.max(0.34, 0.48 + focus * 0.52);
+          const scale = Math.max(0.78, 0.84 + focus * 0.24);
+
+          card.style.opacity = opacity;
+          card.style.transform = `translate3d(calc(-50% + ${x}px), calc(-50% + ${y}px), 0) rotateZ(${rotate}deg) scale(${scale})`;
+          card.classList.toggle("isActive", activeDistance < metrics.itemWidth * 0.42);
+        });
+
+        scrollState.last = scrollState.current;
+        requestAnimationFrame(renderGallery);
+      };
+
+      const handleGalleryWheel = (event) => {
+        event.preventDefault();
+        scrollState.target += event.deltaY * 1.05;
+        clearTimeout(snapTimer);
+        snapTimer = setTimeout(checkSnap, 420);
+      };
+
+      railSection.addEventListener("wheel", handleGalleryWheel, { passive: false });
+
+      rail.addEventListener("pointerdown", (event) => {
+        dragging = true;
+        dragX = event.clientX;
+        dragStart = scrollState.target;
+        rail.setPointerCapture(event.pointerId);
+      });
+
+      rail.addEventListener("pointermove", (event) => {
+        if (!dragging) return;
+        scrollState.target = dragStart - (event.clientX - dragX) * 1.25;
+      });
+
+      const endDrag = () => {
+        dragging = false;
+        clearTimeout(snapTimer);
+        snapTimer = setTimeout(checkSnap, 220);
+      };
+
+      rail.addEventListener("pointerup", endDrag);
+      rail.addEventListener("pointercancel", endDrag);
+      renderGallery();
+      }
+
+      const strengthStack = document.querySelector(".staticStrengthStack");
+      const strengthCards = [...document.querySelectorAll(".staticStrengthStack .scroll-stack-card")];
+      const updateStrengthStack = () => {
+        if (!strengthStack || !strengthCards.length) return;
+        const viewport = window.innerHeight;
+        const stackTop = viewport * 0.17;
+        const end = strengthStack.querySelector(".scroll-stack-end");
+        const stackDocumentTop = strengthStack.getBoundingClientRect().top + window.scrollY;
+        const endTop = stackDocumentTop + end.offsetTop;
+
+        strengthCards.forEach((card, index) => {
+          const cardTop = stackDocumentTop + card.offsetTop;
+          const pinStart = cardTop - stackTop - index * 22;
+          const pinEnd = endTop - viewport * 0.52;
+          const progress = Math.min(1, Math.max(0, (window.scrollY - pinStart) / Math.max(1, cardTop - viewport * 0.08 - pinStart)));
+          const targetScale = 0.86 + index * 0.035;
+          const scale = 1 - progress * (1 - targetScale);
+          let translateY = 0;
+
+          if (window.scrollY >= pinStart && window.scrollY <= pinEnd) {
+            translateY = window.scrollY - cardTop + stackTop + index * 22;
+          } else if (window.scrollY > pinEnd) {
+            translateY = pinEnd - cardTop + stackTop + index * 22;
+          }
+
+          card.style.transform = `translate3d(0, ${translateY}px, 0) scale(${scale})`;
+          card.style.zIndex = String(index + 1);
+        });
+      };
+
+      window.addEventListener("scroll", updateStrengthStack, { passive: true });
+      window.addEventListener("resize", updateStrengthStack);
+      updateStrengthStack();
+
+      const tiltedCards = document.querySelectorAll(
+        ".profileAboutCard, .profileExperienceCard, .profileCapabilityGrid article, .projectCard"
+      );
+
+      tiltedCards.forEach((card) => {
+        card.classList.add("tilted-card");
+        let tiltRect = null;
+
+        card.addEventListener("pointermove", (event) => {
+          if (event.pointerType === "touch") return;
+          const rect = tiltRect || card.getBoundingClientRect();
+          const x = (event.clientX - rect.left) / rect.width;
+          const y = (event.clientY - rect.top) / rect.height;
+
+          card.style.setProperty("--tilt-x", "0deg");
+          card.style.setProperty("--tilt-y", "0deg");
+          card.style.setProperty(
+            "--tilt-lift",
+            card.matches(".profileCapabilityGrid article")
+              ? "-9px"
+              : card.classList.contains("projectCard")
+                ? "-12px"
+                : "-12px"
+          );
+          card.style.setProperty(
+            "--tilt-depth",
+            card.matches(".profileCapabilityGrid article")
+              ? "24px"
+              : card.classList.contains("projectCard")
+                ? "32px"
+                : "34px"
+          );
+          card.style.setProperty(
+            "--tilt-scale",
+            card.matches(".profileCapabilityGrid article")
+              ? "1.03"
+              : card.classList.contains("projectCard")
+                ? "1.025"
+                : "1.035"
+          );
+          card.style.setProperty("--pointer-x", `${x * 100}%`);
+          card.style.setProperty("--pointer-y", `${y * 100}%`);
+        });
+
+        card.addEventListener("pointerenter", (event) => {
+          if (event.pointerType !== "touch") tiltRect = card.getBoundingClientRect();
+        });
+
+        card.addEventListener("pointerleave", () => {
+          tiltRect = null;
+          card.style.setProperty("--tilt-x", "0deg");
+          card.style.setProperty("--tilt-y", "0deg");
+          card.style.setProperty("--tilt-scale", "1");
+          card.style.setProperty("--tilt-lift", "0px");
+          card.style.setProperty("--tilt-depth", "0px");
+        });
+      });
+    </script>
+  </body>
+</html>

@@ -1,0 +1,99 @@
+.star-border-container {
+  position: relative;
+  display: inline-block;
+  overflow: hidden;
+  border-radius: 6px;
+  isolation: isolate;
+}
+
+.border-gradient-bottom,
+.border-gradient-top {
+  position: absolute;
+  z-index: 0;
+  width: 300%;
+  height: 55%;
+  border-radius: 50%;
+  opacity: 0.62;
+  pointer-events: none;
+}
+
+.border-gradient-bottom {
+  right: -250%;
+  bottom: -12px;
+  background: radial-gradient(circle, #8ccfff, transparent 11%);
+  animation: star-movement-bottom linear infinite alternate;
+  animation-duration: 7s;
+}
+
+.border-gradient-top {
+  top: -12px;
+  left: -250%;
+  background: radial-gradient(circle, #8ccfff, transparent 11%);
+  animation: star-movement-top linear infinite alternate;
+  animation-duration: 7s;
+}
+
+.star-border-container .inner-content {
+  position: relative;
+  z-index: 1;
+  display: flex;
+  width: 100%;
+  height: 100%;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  border: 1px solid rgba(255, 255, 255, 0.16);
+  border-radius: 5px;
+  background: #050505;
+  color: rgba(255, 255, 255, 0.9);
+}
+
+.contactButton.starContact {
+  min-width: 116px;
+  height: 44px;
+  padding-right: 0;
+  padding-left: 0;
+  background: transparent;
+  box-shadow: none;
+}
+
+.contactButton.starContact .inner-content {
+  padding: 0 22px;
+}
+
+.contactButton.starContact:hover .inner-content {
+  border-color: rgba(140, 207, 255, 0.42);
+  background: #090d12;
+}
+
+@keyframes star-movement-bottom {
+  from {
+    transform: translateX(0);
+    opacity: 0.82;
+  }
+
+  to {
+    transform: translateX(-100%);
+    opacity: 0.08;
+  }
+}
+
+@keyframes star-movement-top {
+  from {
+    transform: translateX(0);
+    opacity: 0.82;
+  }
+
+  to {
+    transform: translateX(100%);
+    opacity: 0.08;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .border-gradient-bottom,
+  .border-gradient-top {
+    animation: none;
+    opacity: 0.3;
+  }
+}
